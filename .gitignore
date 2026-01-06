@@ -7,6 +7,9 @@ node_modules/
 backend/.env
 node_modules/
 backend/uploads/
+# Environment variables
+.env
+backend/.env
 
 # Ignore files containing secret keys
 *secret*
